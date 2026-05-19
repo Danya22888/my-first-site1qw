@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Мой интерактивный сайт</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+    <div class="card">
+        <!-- Добавили меню навигации -->
+        <nav style="margin-bottom: 20px;">
+            <a href="/" style="margin-right: 15px; text-decoration: none; color: #333; font-weight: bold;">Главная</a>
+            <a href="/about" style="margin-right: 15px; text-decoration: none; color: #007bff;">Обо мне</a>
+            <a href="/contacts" style="text-decoration: none; color: #007bff;">Контакты</a>
+        </nav>
+
+        {% if name %}
+            <h1>Привет, {{ name }}! 👋</h1>
+        {% else %}
+            <h1>Предсказание дня 🔮</h1>
+        {% endif %}
+        
+        <p style="font-size: 1.2rem; font-weight: 500; color: #007bff; margin: 20px 0;">
+            {{ text_prediction }}
+        </p>
+
+        <form method="POST" action="/" style="margin-top: 20px;">
+            <input type="text" name="username" placeholder="Введите ваше имя" required 
+                   style="padding: 10px; border: 1px solid #ccc; border-radius: 6px; width: 80%; margin-bottom: 10px; font-size: 1rem;">
+            <br>
+            <button type="submit" class="btn" style="border: none; cursor: pointer; width: 87%;">
+                Получить предсказание
+            </button>
+        </form>
+    </div>
+
+</body>
+</html>
+

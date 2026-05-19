@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Контакты</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <div class="card">
+        <!-- Меню навигации -->
+        <nav style="margin-bottom: 20px;">
+            <a href="/" style="margin-right: 15px; text-decoration: none; color: #007bff;">Главная</a>
+            <a href="/about" style="margin-right: 15px; text-decoration: none; color: #007bff;">Обо мне</a>
+            <a href="/contacts" style="text-decoration: none; color: #333; font-weight: bold;">Контакты</a>
+        </nav>
+
+        <h1>Контакты 📞</h1>
+        <p style="color: #666; margin-bottom: 20px;">Свяжитесь со мной удобным способом:</p>
+
+        <!-- Кнопки контактов (можете заменить ссылки на свои позже) -->
+        <a href="https://t.me" target="_blank" class="btn btn-tg">Telegram</a>
+        <br>
+        <a href="mailto:your_email@example.com" class="btn btn-email">Электронная почта</a>
+    </div>
+</body>
+</html>
